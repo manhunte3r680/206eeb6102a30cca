@@ -1,0 +1,443 @@
+[Script Info]
+ScriptType: v4.00+
+Collisions: Normal
+PlayResX: 720
+PlayResY: 576
+Timer: 100.0
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,sans-serif,38,&H00FFFFFF,&H00FFFFFF,&H000F0F0F,&H000F0F0F,0,0,0,0,100,100,0,0.00,1,2,3,2,20,20,20,0
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:01:26.33,0:01:29.13,Default,,0,0,0,,In Magix, it is time\Nfor the Rose Festival.
+Dialogue: 0,0:01:29.21,0:01:32.25,Default,,0,0,0,,Musa has stayed at Alfea\Nlost in her memories,
+Dialogue: 0,0:01:32.33,0:01:34.73,Default,,0,0,0,,while Bloom, Brandon, Sky and Stella
+Dialogue: 0,0:01:34.81,0:01:37.93,Default,,0,0,0,,have shared exciting times\Nduring a motorcycle race.
+Dialogue: 0,0:01:38.01,0:01:40.21,Default,,0,0,0,,Riven, tricked by the Trix,
+Dialogue: 0,0:01:40.29,0:01:42.85,Default,,0,0,0,,accuses Bloom\Nof causing his accident.
+Dialogue: 0,0:01:42.93,0:01:45.01,Default,,0,0,0,,He believes that\NDarcy has saved him
+Dialogue: 0,0:01:45.09,0:01:47.45,Default,,0,0,0,,so he leaves the group\Nand goes away with her.
+Dialogue: 0,0:01:51.29,0:01:54.65,Default,,0,0,0,,#CREEPY, DRAMATIC MUSIc
+Dialogue: 0,0:01:57.73,0:02:02.09,Default,,0,0,0,,(ECHOING) Bloom! Bloom!
+Dialogue: 0,0:02:02.17,0:02:04.57,Default,,0,0,0,,We meet at last,\Nmy precious little angel.
+Dialogue: 0,0:02:04.65,0:02:05.77,Default,,0,0,0,,Where am I?
+Dialogue: 0,0:02:05.85,0:02:07.21,Default,,0,0,0,,This isn't the Realm of Magix.
+Dialogue: 0,0:02:07.29,0:02:09.41,Default,,0,0,0,,No. And we don't have much time.
+Dialogue: 0,0:02:09.49,0:02:11.77,Default,,0,0,0,,Time for what? Who are you?
+Dialogue: 0,0:02:11.85,0:02:13.01,Default,,0,0,0,,I am Daphne.
+Dialogue: 0,0:02:13.09,0:02:14.97,Default,,0,0,0,,Listen carefully, Bloom.
+Dialogue: 0,0:02:15.05,0:02:17.41,Default,,0,0,0,,You must come to me.
+Dialogue: 0,0:02:17.49,0:02:19.17,Default,,0,0,0,,But I... I...
+Dialogue: 0,0:02:19.25,0:02:21.97,Default,,0,0,0,,Yes, Bloom. Come to me.
+Dialogue: 0,0:02:22.05,0:02:24.81,Default,,0,0,0,,Come to me, Bloom.\NYou must come to me.
+Dialogue: 0,0:02:24.89,0:02:28.37,Default,,0,0,0,,Here I am! I... I'm coming.
+Dialogue: 0,0:02:28.45,0:02:30.17,Default,,0,0,0,,Wait for me!
+Dialogue: 0,0:02:34.33,0:02:36.05,Default,,0,0,0,,No, wait, don't tell me.
+Dialogue: 0,0:02:36.13,0:02:37.57,Default,,0,0,0,,SHE SNIFFS
+Dialogue: 0,0:02:37.65,0:02:39.17,Default,,0,0,0,,Ah, it's you, Flora!
+Dialogue: 0,0:02:39.25,0:02:41.45,Default,,0,0,0,,I would recognize\Nthat perfume anywhere!
+Dialogue: 0,0:02:41.53,0:02:43.69,Default,,0,0,0,,Stop joking, Stella!\NI'm here about Bloom.
+Dialogue: 0,0:02:43.77,0:02:45.97,Default,,0,0,0,,Wrong room,\Nshe sleeps in yours, remember?
+Dialogue: 0,0:02:46.05,0:02:49.37,Default,,0,0,0,,No listen! She's doing it again,\NStella. You understand?
+Dialogue: 0,0:02:49.45,0:02:50.49,Default,,0,0,0,,STELLA YAWNS LOUDLY
+Dialogue: 0,0:02:50.57,0:02:52.17,Default,,0,0,0,,Understand what?
+Dialogue: 0,0:02:52.25,0:02:53.81,Default,,0,0,0,,THUNDER AND LIGHTNING
+Dialogue: 0,0:02:53.89,0:02:56.65,Default,,0,0,0,,You see, she's talking\Nto someone in her sleep.
+Dialogue: 0,0:02:56.73,0:02:58.25,Default,,0,0,0,,That's not so unusual.
+Dialogue: 0,0:02:58.33,0:03:00.89,Default,,0,0,0,,She's probably having\Na nightmare or something.
+Dialogue: 0,0:03:00.97,0:03:03.09,Default,,0,0,0,,But that's not just a nightmare!
+Dialogue: 0,0:03:03.17,0:03:05.29,Default,,0,0,0,,- Look at her!\N- Don't go! I'm coming. Wait!
+Dialogue: 0,0:03:05.37,0:03:08.45,Default,,0,0,0,,That's amazing! Looks like\Nshe's transforming in her sleep!
+Dialogue: 0,0:03:08.53,0:03:10.05,Default,,0,0,0,,Maybe we oughta do something.
+Dialogue: 0,0:03:10.13,0:03:12.97,Default,,0,0,0,,Let's get the others. Maybe Tecna\Ncan do something to help her,
+Dialogue: 0,0:03:13.05,0:03:14.69,Default,,0,0,0,,- or Musa, or...\N- Flora!
+Dialogue: 0,0:03:14.77,0:03:17.53,Default,,0,0,0,,...maybe we should tell Miss\NGriselda. No! Maybe not!
+Dialogue: 0,0:03:17.61,0:03:19.29,Default,,0,0,0,,- Let's go and see Faragonda.\N- Flora!
+Dialogue: 0,0:03:19.37,0:03:21.57,Default,,0,0,0,,Or maybe we shouldn't\Ndo anything at all, you know,
+Dialogue: 0,0:03:21.65,0:03:24.05,Default,,0,0,0,,- like, like for a sleep walker.\N- Flora, listen. Flora!
+Dialogue: 0,0:03:24.13,0:03:26.21,Default,,0,0,0,,- Huh? What?\N- Calm down!
+Dialogue: 0,0:03:26.29,0:03:27.73,Default,,0,0,0,,Or else, you'll upset me too!
+Dialogue: 0,0:03:27.81,0:03:29.65,Default,,0,0,0,,Then I'll raise my voice and then...
+Dialogue: 0,0:03:29.73,0:03:33.93,Default,,0,0,0,,Stella? Flora? For crying out loud!\NWhat are you doing?
+Dialogue: 0,0:03:36.13,0:03:38.41,Default,,0,0,0,,No, it wasn't a nightmare.
+Dialogue: 0,0:03:40.29,0:03:42.93,Default,,0,0,0,,It wasn't really a dream either...\NI dunno...
+Dialogue: 0,0:03:43.01,0:03:45.57,Default,,0,0,0,,Try to give me more details.
+Dialogue: 0,0:03:45.65,0:03:46.97,Default,,0,0,0,,It's hard to explain.
+Dialogue: 0,0:03:47.05,0:03:49.73,Default,,0,0,0,,It was a lot more vivid\Nthan a dream.
+Dialogue: 0,0:03:49.81,0:03:53.93,Default,,0,0,0,,Plastic cognitive projection\Nwith physio-chemical resonance...
+Dialogue: 0,0:03:54.01,0:03:55.49,Default,,0,0,0,,There were colours everywhere.
+Dialogue: 0,0:03:55.57,0:03:57.61,Default,,0,0,0,,And then, I saw a face\Nand this beautiful woman.
+Dialogue: 0,0:03:57.69,0:04:00.81,Default,,0,0,0,,Psycho plasmatic evanescent\Napparition, level twenty-six.
+Dialogue: 0,0:04:00.89,0:04:03.81,Default,,0,0,0,,Hey, Tecna! Will you please\Nstop cutting in with that thing?
+Dialogue: 0,0:04:03.89,0:04:04.89,Default,,0,0,0,,It's okay, Musa.
+Dialogue: 0,0:04:04.97,0:04:07.69,Default,,0,0,0,,Tecna's been keeping a log\Nof my dreams to analyze them.
+Dialogue: 0,0:04:07.77,0:04:10.25,Default,,0,0,0,,If you slept hooked to\Nan electro-mind reader, I could.
+Dialogue: 0,0:04:10.33,0:04:11.49,Default,,0,0,0,,Forget it! And by the way,
+Dialogue: 0,0:04:11.57,0:04:14.13,Default,,0,0,0,,I'd appreciate if you'd stop\Ncoming into my room at night.
+Dialogue: 0,0:04:14.21,0:04:16.05,Default,,0,0,0,,So what? I woke you up, that's all.
+Dialogue: 0,0:04:16.13,0:04:18.49,Default,,0,0,0,,I've processed all the data\Nfrom my dream probe
+Dialogue: 0,0:04:18.57,0:04:20.25,Default,,0,0,0,,and there's a strong possibility\Nthat
+Dialogue: 0,0:04:20.33,0:04:22.01,Default,,0,0,0,,that was a psycho-magic message.
+Dialogue: 0,0:04:22.09,0:04:25.21,Default,,0,0,0,,You mean, the woman was trying\Nto communicate with me...?
+Dialogue: 0,0:04:25.29,0:04:26.89,Default,,0,0,0,,Through your dream, yes.
+Dialogue: 0,0:04:26.97,0:04:30.65,Default,,0,0,0,,From the memory waves she left\Nin your cortex I came up with this.
+Dialogue: 0,0:04:30.73,0:04:33.05,Default,,0,0,0,,So, what do you think? Is this her?
+Dialogue: 0,0:04:33.13,0:04:35.33,Default,,0,0,0,,Wow Tecna! You're\Na true-blue techno-wizard!
+Dialogue: 0,0:04:35.41,0:04:37.81,Default,,0,0,0,,I'd rather be called a fairy,\Nbut thanks anyway.
+Dialogue: 0,0:04:37.89,0:04:39.57,Default,,0,0,0,,Now that I get a better look at her,
+Dialogue: 0,0:04:39.65,0:04:41.49,Default,,0,0,0,,I'm sure I've seen her somewhere...
+Dialogue: 0,0:04:41.57,0:04:43.69,Default,,0,0,0,,Of course! I remember now!
+Dialogue: 0,0:04:45.61,0:04:48.85,Default,,0,0,0,,It was... in Magix.\NIn the main square.
+Dialogue: 0,0:04:48.93,0:04:50.53,Default,,0,0,0,,She wasn't walking about.
+Dialogue: 0,0:04:50.61,0:04:55.45,Default,,0,0,0,,But she was looking at me...\Nfrom the facade of a tall building.
+Dialogue: 0,0:04:55.53,0:04:57.85,Default,,0,0,0,,Ah! Now I get it!\NIt was indigestion!
+Dialogue: 0,0:04:57.93,0:04:59.69,Default,,0,0,0,,My stomach is perfectly fine, Stella.
+Dialogue: 0,0:04:59.77,0:05:02.57,Default,,0,0,0,,I meant "mental" indigestion.\NYou've got too much on your plate.
+Dialogue: 0,0:05:02.65,0:05:05.49,Default,,0,0,0,,What, with all the exams coming up,\Nyou've got a lot to study.
+Dialogue: 0,0:05:05.57,0:05:08.93,Default,,0,0,0,,Plus, you being an earthling, your\Nbrain isn't used to work so hard,
+Dialogue: 0,0:05:09.01,0:05:11.01,Default,,0,0,0,,- you know what I mean?\N- No, I don't!!
+Dialogue: 0,0:05:11.09,0:05:13.53,Default,,0,0,0,,Listen, you had a dream, that's all!
+Dialogue: 0,0:05:13.61,0:05:16.97,Default,,0,0,0,,- It wasn't just a dream!\N- Bloom boom... boom Bloom...
+Dialogue: 0,0:05:17.05,0:05:18.93,Default,,0,0,0,,Uh, you being poetic or sarcastic?
+Dialogue: 0,0:05:19.01,0:05:21.77,Default,,0,0,0,,Boom, Tecna! That's what you hear\Nwhen a balloon bursts
+Dialogue: 0,0:05:21.85,0:05:24.29,Default,,0,0,0,,or when you blow things\Nout of proportion.
+Dialogue: 0,0:05:24.37,0:05:27.57,Default,,0,0,0,,Are you saying I'm making things up?\NWell, I'm not, okay!
+Dialogue: 0,0:05:27.65,0:05:30.37,Default,,0,0,0,,First I was just hearing her voice,\Nbut last night I saw her!
+Dialogue: 0,0:05:30.45,0:05:32.57,Default,,0,0,0,,- Boom!\N- I did! She was real!
+Dialogue: 0,0:05:32.65,0:05:34.21,Default,,0,0,0,,And I'll prove it to you!
+Dialogue: 0,0:05:36.93,0:05:40.77,Default,,0,0,0,,What? What did I say?\NWhy the long faces? What?
+Dialogue: 0,0:05:41.93,0:05:44.69,Default,,0,0,0,,I'll show them! I'll show them all!
+Dialogue: 0,0:05:44.77,0:05:48.01,Default,,0,0,0,,Morning Bloom. Still working\Non your history of Magic project?
+Dialogue: 0,0:05:48.09,0:05:49.57,Default,,0,0,0,,More or less. I'm looking for a book
+Dialogue: 0,0:05:49.65,0:05:52.57,Default,,0,0,0,,but I'm not sure where to start\Nlooking, I just have a name.
+Dialogue: 0,0:05:52.65,0:05:55.25,Default,,0,0,0,,Well then, go up to the research\Nlectern behind those stacks
+Dialogue: 0,0:05:55.33,0:05:57.81,Default,,0,0,0,,and say the name.\NThe library will search for you.
+Dialogue: 0,0:05:57.89,0:05:59.81,Default,,0,0,0,,- The library?!\N- Yes! Now, go!
+Dialogue: 0,0:06:02.29,0:06:04.85,Default,,0,0,0,,The library will do the search...
+Dialogue: 0,0:06:07.29,0:06:08.37,Default,,0,0,0,,SHE CLEARS HER THROAT
+Dialogue: 0,0:06:08.45,0:06:09.61,Default,,0,0,0,,Daphne!
+Dialogue: 0,0:06:12.69,0:06:15.49,Default,,0,0,0,,Wow! That was quick!\NMuch faster than the Internet.
+Dialogue: 0,0:06:15.57,0:06:17.17,Default,,0,0,0,,Let's see... Daphne...
+Dialogue: 0,0:06:17.25,0:06:19.65,Default,,0,0,0,,No, I don't want to know\Nwhat it means!
+Dialogue: 0,0:06:19.73,0:06:22.41,Default,,0,0,0,,I want to know about a fairy\Nnamed Daphne.
+Dialogue: 0,0:06:22.49,0:06:24.13,Default,,0,0,0,,Daphne the fairy!
+Dialogue: 0,0:06:28.93,0:06:31.13,Default,,0,0,0,,Hey! Look at all this stuff!
+Dialogue: 0,0:06:31.21,0:06:33.81,Default,,0,0,0,,Okay, Daphne,\None of the nine nymphs of Magix,
+Dialogue: 0,0:06:33.89,0:06:36.89,Default,,0,0,0,,the supreme fairies who ruled\Nover the magic dimension
+Dialogue: 0,0:06:36.97,0:06:39.49,Default,,0,0,0,,during the eons\Nfollowing the dragon's disappearance.
+Dialogue: 0,0:06:39.57,0:06:41.17,Default,,0,0,0,,Daphne, Nymph of Magix!
+Dialogue: 0,0:06:44.13,0:06:48.17,Default,,0,0,0,,Oh! Wait! Stop! Enough!\NAh! Miss Barbatea!
+Dialogue: 0,0:06:49.29,0:06:51.49,Default,,0,0,0,,What's going on? Oh no!
+Dialogue: 0,0:06:51.57,0:06:54.89,Default,,0,0,0,,The rare books! The golden gate!
+Dialogue: 0,0:06:54.97,0:06:56.97,Default,,0,0,0,,SHE YELLS
+Dialogue: 0,0:06:57.05,0:06:59.89,Default,,0,0,0,,Miss Faragonda!
+Dialogue: 0,0:06:59.97,0:07:01.81,Default,,0,0,0,,Oh no!
+Dialogue: 0,0:07:01.89,0:07:06.41,Default,,0,0,0,,Okay, okay... Enough already!\NNo more books, please. Stop!
+Dialogue: 0,0:07:06.49,0:07:08.17,Default,,0,0,0,,Closus.
+Dialogue: 0,0:07:11.25,0:07:15.61,Default,,0,0,0,,I would say the library's research\Nsystem needs a complete overhaul.
+Dialogue: 0,0:07:15.69,0:07:17.81,Default,,0,0,0,,It's okay, Bloom. It's all over.
+Dialogue: 0,0:07:17.89,0:07:19.61,Default,,0,0,0,,The golden gate was about to open!
+Dialogue: 0,0:07:19.69,0:07:21.81,Default,,0,0,0,,If something had happened\Nto those books...
+Dialogue: 0,0:07:21.89,0:07:23.41,Default,,0,0,0,,I could never forgive myself!
+Dialogue: 0,0:07:23.49,0:07:26.37,Default,,0,0,0,,All those powerful texts\Nwritten by and for magicians.
+Dialogue: 0,0:07:26.45,0:07:28.89,Default,,0,0,0,,There's no cause for alarm.\NYou okay, Bloom?
+Dialogue: 0,0:07:28.97,0:07:30.97,Default,,0,0,0,,- I think so.\N- Good. Go on, then.
+Dialogue: 0,0:07:31.05,0:07:33.17,Default,,0,0,0,,You can do your research\Nanother time.
+Dialogue: 0,0:07:33.25,0:07:34.73,Default,,0,0,0,,Thank you, Miss.
+Dialogue: 0,0:07:38.97,0:07:40.33,Default,,0,0,0,,Daphne, the Nymph.
+Dialogue: 0,0:07:40.41,0:07:42.29,Default,,0,0,0,,- Miss Barbatea!\N- Uh, yes?
+Dialogue: 0,0:07:42.37,0:07:45.01,Default,,0,0,0,,Put the books back in the stacks\Nand shut the library.
+Dialogue: 0,0:07:45.09,0:07:46.29,Default,,0,0,0,,Yes, of course. Uh...
+Dialogue: 0,0:07:46.37,0:07:49.33,Default,,0,0,0,,- Shut the library!?\N- Yes, and don't use magic.
+Dialogue: 0,0:07:49.41,0:07:51.17,Default,,0,0,0,,After what happened,\Nyou never know.
+Dialogue: 0,0:07:51.25,0:07:52.77,Default,,0,0,0,,- N-n-no magic?!\N- That's right.
+Dialogue: 0,0:07:52.85,0:07:54.61,Default,,0,0,0,,I hope you\Ndon't have a problem with that.
+Dialogue: 0,0:07:54.69,0:07:57.13,Default,,0,0,0,,Yes, I mean...No!
+Dialogue: 0,0:07:59.45,0:08:01.93,Default,,0,0,0,,I don't understand.\NI didn't say anything wrong.
+Dialogue: 0,0:08:02.01,0:08:04.57,Default,,0,0,0,,I just made an innocent remark,\Nthat's all.
+Dialogue: 0,0:08:04.65,0:08:06.77,Default,,0,0,0,,Right! Define "innocent".
+Dialogue: 0,0:08:06.85,0:08:09.45,Default,,0,0,0,,Follow your plants' example\Nand be quiet, alright?
+Dialogue: 0,0:08:09.53,0:08:12.29,Default,,0,0,0,,My plants know better\Nthan to speak before thinking.
+Dialogue: 0,0:08:14.13,0:08:16.57,Default,,0,0,0,,- Don't you start, Musa, or else I...\N- Or else what?
+Dialogue: 0,0:08:16.65,0:08:19.21,Default,,0,0,0,,Or else I'll start\Ntalking about something else...
+Dialogue: 0,0:08:19.29,0:08:21.21,Default,,0,0,0,,like "boys" for instance.
+Dialogue: 0,0:08:21.29,0:08:23.29,Default,,0,0,0,,Boring! Now, if you'll excuse me,
+Dialogue: 0,0:08:23.37,0:08:26.09,Default,,0,0,0,,I've got stuff to read for tomorrow,\Nand this is my room!
+Dialogue: 0,0:08:26.17,0:08:27.41,Default,,0,0,0,,Aw, come on Musa!
+Dialogue: 0,0:08:27.49,0:08:29.33,Default,,0,0,0,,Close that book and spill the beans.
+Dialogue: 0,0:08:29.41,0:08:30.41,Default,,0,0,0,,Like, we all know that
+Dialogue: 0,0:08:30.49,0:08:33.33,Default,,0,0,0,,whenever she sees Timmy, our friend\NTecna blushes from head to toe.
+Dialogue: 0,0:08:33.41,0:08:34.41,Default,,0,0,0,,What?
+Dialogue: 0,0:08:34.49,0:08:36.01,Default,,0,0,0,,That is not true!
+Dialogue: 0,0:08:36.09,0:08:38.61,Default,,0,0,0,,And it's obvious that Bloom\Nhas a soft spot for Brandon.
+Dialogue: 0,0:08:38.69,0:08:39.89,Default,,0,0,0,,As for me, I admit
+Dialogue: 0,0:08:39.97,0:08:42.13,Default,,0,0,0,,that I do find Sky kinda cute,\Nbut that's it.
+Dialogue: 0,0:08:42.21,0:08:45.09,Default,,0,0,0,,Now, let's talk about Riven.\NRiven. Mm...
+Dialogue: 0,0:08:45.17,0:08:46.25,Default,,0,0,0,,I've got to study.
+Dialogue: 0,0:08:46.33,0:08:48.01,Default,,0,0,0,,That guy doesn't even\Nlook at you. Huh?
+Dialogue: 0,0:08:48.09,0:08:50.09,Default,,0,0,0,,Stella!! Stop it!
+Dialogue: 0,0:08:50.17,0:08:52.33,Default,,0,0,0,,Chill, Flora!\NI was just asking her if...
+Dialogue: 0,0:08:52.41,0:08:55.33,Default,,0,0,0,,What did I just say?\NI don't care about stupid boys!
+Dialogue: 0,0:08:55.41,0:08:56.93,Default,,0,0,0,,Oh! It was just a joke!
+Dialogue: 0,0:08:57.01,0:08:58.77,Default,,0,0,0,,And, anyway,\Nsince the day of the Rose,
+Dialogue: 0,0:08:58.85,0:09:00.97,Default,,0,0,0,,the only one\NRiven cares about is Darcy.
+Dialogue: 0,0:09:01.05,0:09:03.81,Default,,0,0,0,,Of course, you didn't know that,\Nyou weren't with us.
+Dialogue: 0,0:09:03.89,0:09:06.49,Default,,0,0,0,,Yeah, well...\Nwhat does it matter to me, huh?
+Dialogue: 0,0:09:06.57,0:09:08.45,Default,,0,0,0,,It doesn't matter one bit!
+Dialogue: 0,0:09:08.53,0:09:10.77,Default,,0,0,0,,MUSA SOBS
+Dialogue: 0,0:09:10.85,0:09:12.89,Default,,0,0,0,,Why are you looking at me like that?
+Dialogue: 0,0:09:12.97,0:09:15.61,Default,,0,0,0,,- What did I say? What?\N- ALL: Stella!
+Dialogue: 0,0:09:15.69,0:09:18.49,Default,,0,0,0,,Yes, Kiko. You're right.
+Dialogue: 0,0:09:18.57,0:09:20.61,Default,,0,0,0,,Let's go tell the others right away\Nand then...
+Dialogue: 0,0:09:20.69,0:09:23.85,Default,,0,0,0,,Ah! Here's Musa!\NJust who I was looking for.
+Dialogue: 0,0:09:23.93,0:09:26.53,Default,,0,0,0,,Hey Musa! You'll never believe\Nwhat happened to me.
+Dialogue: 0,0:09:26.61,0:09:28.01,Default,,0,0,0,,I was at the...
+Dialogue: 0,0:09:28.09,0:09:29.57,Default,,0,0,0,,...library.
+Dialogue: 0,0:09:32.37,0:09:33.85,Default,,0,0,0,,What's wrong with her.
+Dialogue: 0,0:09:36.49,0:09:38.45,Default,,0,0,0,,CRASH! BOING!
+Dialogue: 0,0:09:41.65,0:09:43.13,Default,,0,0,0,,Oh, Bloom, I'm so sorry.
+Dialogue: 0,0:09:43.21,0:09:45.01,Default,,0,0,0,,It's alright, Stella. Things happen.
+Dialogue: 0,0:09:45.09,0:09:46.73,Default,,0,0,0,,No, no. I'm talking about earlier.
+Dialogue: 0,0:09:46.81,0:09:48.69,Default,,0,0,0,,I should never\Nhave teased you like that.
+Dialogue: 0,0:09:48.77,0:09:49.77,Default,,0,0,0,,I'm a bit sensitive.
+Dialogue: 0,0:09:49.85,0:09:52.45,Default,,0,0,0,,I have to apologize to Musa too.\NDo you know where she is?
+Dialogue: 0,0:09:52.53,0:09:54.25,Default,,0,0,0,,She went that way.\NShe looked upset.
+Dialogue: 0,0:09:54.33,0:09:56.41,Default,,0,0,0,,Oh no, don't say that! Musa!
+Dialogue: 0,0:10:01.09,0:10:04.37,Default,,0,0,0,,No! She took the bus! She's gone.
+Dialogue: 0,0:10:04.45,0:10:06.41,Default,,0,0,0,,Now, who's gonna go and get her?
+Dialogue: 0,0:10:06.49,0:10:08.89,Default,,0,0,0,,Stella, will you tell me\Nwhat happened?
+Dialogue: 0,0:10:08.97,0:10:11.17,Default,,0,0,0,,It's just that I can't\Ndo anything right, today.
+Dialogue: 0,0:10:11.25,0:10:13.29,Default,,0,0,0,,Ah. (JESTING)And that's news?
+Dialogue: 0,0:10:14.61,0:10:17.61,Default,,0,0,0,,Well, I guess I do deserve\Nto get some flak...
+Dialogue: 0,0:10:17.69,0:10:19.61,Default,,0,0,0,,By the way,\Nwhat did you do to your hair?
+Dialogue: 0,0:10:19.69,0:10:22.01,Default,,0,0,0,,- Brush it with an egg beater?\N- Stella!
+Dialogue: 0,0:10:24.13,0:10:25.85,Default,,0,0,0,,Magix Station.
+Dialogue: 0,0:10:30.89,0:10:33.97,Default,,0,0,0,,Stella can be so obnoxious sometimes.
+Dialogue: 0,0:10:34.05,0:10:37.85,Default,,0,0,0,,She makes me so mad!\NI can't stand it!
+Dialogue: 0,0:10:42.73,0:10:46.29,Default,,0,0,0,,See what she makes me do?!\NNow, I'm talking to myself!
+Dialogue: 0,0:10:47.33,0:10:48.33,Default,,0,0,0,,What's over there?
+Dialogue: 0,0:10:48.41,0:10:50.33,Default,,0,0,0,,You should have seen\Nthe look on his face.
+Dialogue: 0,0:10:50.41,0:10:51.93,Default,,0,0,0,,He was totally out of it!
+Dialogue: 0,0:10:53.13,0:10:54.81,Default,,0,0,0,,The witches are having a party?
+Dialogue: 0,0:10:58.25,0:11:01.01,Default,,0,0,0,,No! This can't be true!
+Dialogue: 0,0:11:01.09,0:11:02.37,Default,,0,0,0,,You see?
+Dialogue: 0,0:11:03.85,0:11:06.49,Default,,0,0,0,,Riven is with Darcy?!
+Dialogue: 0,0:11:06.57,0:11:09.33,Default,,0,0,0,,You're a very special person,\NRiven...
+Dialogue: 0,0:11:09.41,0:11:11.61,Default,,0,0,0,,It's too bad, though.
+Dialogue: 0,0:11:11.69,0:11:12.97,Default,,0,0,0,,What's too bad?
+Dialogue: 0,0:11:13.05,0:11:16.49,Default,,0,0,0,,The fact that, uh...\Nyour talent, your energy,
+Dialogue: 0,0:11:16.57,0:11:18.73,Default,,0,0,0,,your ambition and courage...
+Dialogue: 0,0:11:18.81,0:11:20.93,Default,,0,0,0,,should be wasted at Red Fountain.
+Dialogue: 0,0:11:21.01,0:11:23.53,Default,,0,0,0,,You could be so much more...
+Dialogue: 0,0:11:23.61,0:11:24.97,Default,,0,0,0,,If you were one of us...
+Dialogue: 0,0:11:25.05,0:11:27.33,Default,,0,0,0,,you could be even more powerful.
+Dialogue: 0,0:11:28.37,0:11:29.37,Default,,0,0,0,,Go on.
+Dialogue: 0,0:11:29.45,0:11:32.29,Default,,0,0,0,,For us, all that matters is knowing\Nthat we can count on you.
+Dialogue: 0,0:11:32.37,0:11:34.57,Default,,0,0,0,,The rest will come all by itself.
+Dialogue: 0,0:11:34.65,0:11:36.45,Default,,0,0,0,,You see,\Nwe don't like the little girls
+Dialogue: 0,0:11:36.53,0:11:37.97,Default,,0,0,0,,who call themselves "Winx".
+Dialogue: 0,0:11:38.05,0:11:39.89,Default,,0,0,0,,We don't like their friends either.
+Dialogue: 0,0:11:39.97,0:11:42.53,Default,,0,0,0,,We agree on this, don't we?
+Dialogue: 0,0:11:42.61,0:11:44.13,Default,,0,0,0,,But, as of today...
+Dialogue: 0,0:11:45.21,0:11:48.33,Default,,0,0,0,,you and I... will be together...
+Dialogue: 0,0:11:48.41,0:11:49.45,Default,,0,0,0,,bound by...
+Dialogue: 0,0:11:50.65,0:11:52.21,Default,,0,0,0,,Magic.
+Dialogue: 0,0:11:59.69,0:12:01.97,Default,,0,0,0,,Well well, look who's here!
+Dialogue: 0,0:12:02.05,0:12:04.33,Default,,0,0,0,,Why! It's one of the little fairies.
+Dialogue: 0,0:12:04.41,0:12:06.13,Default,,0,0,0,,Please, not today, okay.
+Dialogue: 0,0:12:06.21,0:12:08.45,Default,,0,0,0,,- I don't feel...\N- Not so fast!
+Dialogue: 0,0:12:08.53,0:12:10.49,Default,,0,0,0,,Where do you think you're going?
+Dialogue: 0,0:12:10.57,0:12:11.57,Default,,0,0,0,,Back to Alfea.
+Dialogue: 0,0:12:11.65,0:12:13.09,Default,,0,0,0,,No, you're not!
+Dialogue: 0,0:12:13.17,0:12:16.09,Default,,0,0,0,,First, we want to know why you\Nwere spying on our friend, Darcy!
+Dialogue: 0,0:12:16.17,0:12:19.61,Default,,0,0,0,,I wasn't spying on anyone.\NEspecially not Darcy!
+Dialogue: 0,0:12:19.69,0:12:23.17,Default,,0,0,0,,Trust Icy to recognize a spy\Nwhen she sees one!
+Dialogue: 0,0:12:23.25,0:12:24.85,Default,,0,0,0,,I bet you were watching Riven.
+Dialogue: 0,0:12:24.93,0:12:26.49,Default,,0,0,0,,You've got a crush on him,\Ndon't you?
+Dialogue: 0,0:12:26.57,0:12:28.01,Default,,0,0,0,,Leave me alone!
+Dialogue: 0,0:12:28.09,0:12:29.73,Default,,0,0,0,,Silly girl!
+Dialogue: 0,0:12:29.81,0:12:31.37,Default,,0,0,0,,You know, the other day,
+Dialogue: 0,0:12:31.45,0:12:34.09,Default,,0,0,0,,Riven said\Nthat he thinks nothing of you.
+Dialogue: 0,0:12:35.17,0:12:37.65,Default,,0,0,0,,Absolutely nothing!
+Dialogue: 0,0:12:39.45,0:12:41.33,Default,,0,0,0,,SLAP!
+Dialogue: 0,0:12:41.41,0:12:42.73,Default,,0,0,0,,Ouch!
+Dialogue: 0,0:12:44.61,0:12:47.85,Default,,0,0,0,,She... slapped me.\NShe slapped me in the face!
+Dialogue: 0,0:12:47.93,0:12:50.81,Default,,0,0,0,,Whoa! I can even see\Nthe prints of her fingers!
+Dialogue: 0,0:12:50.89,0:12:51.89,Default,,0,0,0,,Does it hurt?
+Dialogue: 0,0:12:51.97,0:12:53.41,Default,,0,0,0,,Of course it hurts, dummy!
+Dialogue: 0,0:12:53.49,0:12:54.81,Default,,0,0,0,,I'm so sorry, Icy.
+Dialogue: 0,0:12:54.89,0:12:56.09,Default,,0,0,0,,I didn't mean to hurt you.
+Dialogue: 0,0:12:56.17,0:12:58.65,Default,,0,0,0,,You... you are going to pay for\Nthis!
+Dialogue: 0,0:12:58.73,0:13:00.49,Default,,0,0,0,,Hey, you! Fetch the others.
+Dialogue: 0,0:13:00.57,0:13:02.21,Default,,0,0,0,,We need to teach this little "Winx"
+Dialogue: 0,0:13:02.29,0:13:05.49,Default,,0,0,0,,a lesson she won't soon forget.
+Dialogue: 0,0:13:05.57,0:13:06.57,Default,,0,0,0,,What do you wanna do?
+Dialogue: 0,0:13:06.65,0:13:08.25,Default,,0,0,0,,Yeah, what's wrong with you, Icy?
+Dialogue: 0,0:13:08.33,0:13:10.09,Default,,0,0,0,,You need back up to fight me?
+Dialogue: 0,0:13:10.17,0:13:11.89,Default,,0,0,0,,I don't want to fight, sweetie.
+Dialogue: 0,0:13:11.97,0:13:13.77,Default,,0,0,0,,I just want\Nto give your facial attributes
+Dialogue: 0,0:13:13.85,0:13:16.29,Default,,0,0,0,,a little magic treatment.
+Dialogue: 0,0:13:16.37,0:13:18.77,Default,,0,0,0,,Hey! Girls! Wanna have some fun?
+Dialogue: 0,0:13:18.85,0:13:22.01,Default,,0,0,0,,Icy's gonna teach a fairy a lesson.\NLet's go!
+Dialogue: 0,0:13:23.05,0:13:25.69,Default,,0,0,0,,Lucy, where are you going?\NStay with me.
+Dialogue: 0,0:13:25.77,0:13:27.49,Default,,0,0,0,,It's stupid to gang up on someone.
+Dialogue: 0,0:13:27.57,0:13:29.13,Default,,0,0,0,,Icy's powerful, Mista.
+Dialogue: 0,0:13:29.21,0:13:32.45,Default,,0,0,0,,Maybe she'll notice me this time.\NI don't want to miss this.
+Dialogue: 0,0:13:34.93,0:13:36.41,Default,,0,0,0,,Congratulations, Stella!
+Dialogue: 0,0:13:36.49,0:13:39.01,Default,,0,0,0,,Musa's gone and you don't know\Nwhich bus she took.
+Dialogue: 0,0:13:39.09,0:13:41.57,Default,,0,0,0,,The only bus that stops here\Nis the one for Magix.
+Dialogue: 0,0:13:41.65,0:13:43.69,Default,,0,0,0,,It's a no-brainer, Flora!
+Dialogue: 0,0:13:43.77,0:13:46.13,Default,,0,0,0,,Yeah, but she could get off\Nanywhere.
+Dialogue: 0,0:13:46.21,0:13:48.81,Default,,0,0,0,,Do you need a Prince,\Nmy Princesses?
+Dialogue: 0,0:13:50.01,0:13:51.01,Default,,0,0,0,,Hi!
+Dialogue: 0,0:13:51.09,0:13:52.77,Default,,0,0,0,,- Sky.\N- Yes, we all saw him.
+Dialogue: 0,0:13:52.85,0:13:54.29,Default,,0,0,0,,We know his name. No need to yell.
+Dialogue: 0,0:13:54.37,0:13:56.17,Default,,0,0,0,,Hey, Tecna!
+Dialogue: 0,0:13:56.25,0:13:58.09,Default,,0,0,0,,Hi, Bloom!\NWe saw you at the bus stop
+Dialogue: 0,0:13:58.17,0:14:00.77,Default,,0,0,0,,and we thought maybe\Nyou needed a ride.
+Dialogue: 0,0:14:00.85,0:14:04.41,Default,,0,0,0,,Hi, Brandon! actually, you guys\Nare showing up just in time.
+Dialogue: 0,0:14:04.49,0:14:06.81,Default,,0,0,0,,- Riven is not with you?\N- Riven?!
+Dialogue: 0,0:14:06.89,0:14:08.57,Default,,0,0,0,,After what happened\Nat the Rose Ball,
+Dialogue: 0,0:14:08.65,0:14:09.81,Default,,0,0,0,,he's outta the group.
+Dialogue: 0,0:14:09.89,0:14:12.33,Default,,0,0,0,,He decided to join\Nanother squad of Specialists,
+Dialogue: 0,0:14:12.41,0:14:13.53,Default,,0,0,0,,which is fine by us.
+Dialogue: 0,0:14:13.61,0:14:15.69,Default,,0,0,0,,We've got to find Musa.\NShe went to Magix and...
+Dialogue: 0,0:14:15.77,0:14:17.89,Default,,0,0,0,,Well then, get in.\NThat's where we're going.
+Dialogue: 0,0:14:17.97,0:14:20.49,Default,,0,0,0,,You can fill us in on the way.\NCome on!
+Dialogue: 0,0:14:23.81,0:14:26.05,Default,,0,0,0,,Don't run away, Musa. It's useless!
+Dialogue: 0,0:14:26.13,0:14:27.57,Default,,0,0,0,,SHE PANTS
+Dialogue: 0,0:14:29.01,0:14:30.41,Default,,0,0,0,,Go away!
+Dialogue: 0,0:14:30.49,0:14:33.21,Default,,0,0,0,,What are we waiting for?\NLet's drive her up the wall!
+Dialogue: 0,0:14:34.21,0:14:36.21,Default,,0,0,0,,SHOOTING NOISES
+Dialogue: 0,0:14:39.13,0:14:41.33,Default,,0,0,0,,Oh, stop it! Stop!
+Dialogue: 0,0:14:45.21,0:14:47.25,Default,,0,0,0,,Oh, Riven, help me, please!
+Dialogue: 0,0:14:47.33,0:14:48.69,Default,,0,0,0,,And why should I?
+Dialogue: 0,0:14:56.49,0:14:57.65,Default,,0,0,0,,There she is!
+Dialogue: 0,0:14:57.73,0:15:00.01,Default,,0,0,0,,They're after her\Nand she's stuck in a dead-end!
+Dialogue: 0,0:15:00.09,0:15:01.13,Default,,0,0,0,,THEY GASP
+Dialogue: 0,0:15:01.21,0:15:03.01,Default,,0,0,0,,We're gonna have to move quickly.
+Dialogue: 0,0:15:06.33,0:15:07.73,Default,,0,0,0,,Oh no!
+Dialogue: 0,0:15:07.81,0:15:10.57,Default,,0,0,0,,Okay, now what do I do?\NI'm trapped!
+Dialogue: 0,0:15:14.37,0:15:17.33,Default,,0,0,0,,Looks like you've reached\Nthe end of the line, fairy.
+Dialogue: 0,0:15:17.41,0:15:19.53,Default,,0,0,0,,ICY CACKLES
+Dialogue: 0,0:15:23.81,0:15:25.89,Default,,0,0,0,,What in the world...!?
+Dialogue: 0,0:15:32.85,0:15:34.61,Default,,0,0,0,,ICY GROWLS
+Dialogue: 0,0:15:38.17,0:15:39.21,Default,,0,0,0,,Guys!
+Dialogue: 0,0:15:39.29,0:15:40.73,Default,,0,0,0,,ALL: Musa!
+Dialogue: 0,0:15:44.89,0:15:46.41,Default,,0,0,0,,Brandon!
+Dialogue: 0,0:15:46.49,0:15:48.41,Default,,0,0,0,,GASPS AND GRUMBLES
+Dialogue: 0,0:15:48.49,0:15:50.33,Default,,0,0,0,,Move.
+Dialogue: 0,0:15:50.41,0:15:51.81,Default,,0,0,0,,Now, let's see...
+Dialogue: 0,0:15:51.89,0:15:55.41,Default,,0,0,0,,if you're gonna be tough...\Nwith me too.
+Dialogue: 0,0:15:56.73,0:15:58.17,Default,,0,0,0,,You want to play rough, huh?
+Dialogue: 0,0:15:58.25,0:16:00.77,Default,,0,0,0,,Well, if that's what you want.
+Dialogue: 0,0:16:00.85,0:16:03.49,Default,,0,0,0,,FIGHTING NOISES
+Dialogue: 0,0:16:09.41,0:16:10.89,Default,,0,0,0,,Come on, girls!
+Dialogue: 0,0:16:14.29,0:16:16.21,Default,,0,0,0,,GIRLS GASP IN FEAR
+Dialogue: 0,0:16:16.29,0:16:18.49,Default,,0,0,0,,SKY CHUCKLES
+Dialogue: 0,0:16:18.57,0:16:22.45,Default,,0,0,0,,THE WITCH GASPS IN FRUSTRATION
+Dialogue: 0,0:16:22.53,0:16:24.09,Default,,0,0,0,,Oh my...
+Dialogue: 0,0:16:24.17,0:16:25.37,Default,,0,0,0,,What's going on?
+Dialogue: 0,0:16:25.45,0:16:30.05,Default,,0,0,0,,STORM GROWLS AS THE SKY RUMBLES
+Dialogue: 0,0:16:35.97,0:16:39.01,Default,,0,0,0,,Oh, this looks bad.\NLet's transform.
+Dialogue: 0,0:16:39.09,0:16:40.65,Default,,0,0,0,,#WINX TRANSFORMATION MUSIC
+Dialogue: 0,0:16:47.81,0:16:50.05,Default,,0,0,0,,MAGICAL TWINKLING
+Dialogue: 0,0:16:54.53,0:16:56.85,Default,,0,0,0,,MORPHING NOISES
+Dialogue: 0,0:17:07.29,0:17:08.29,Default,,0,0,0,,SCANNING NOISES
+Dialogue: 0,0:17:19.37,0:17:22.33,Default,,0,0,0,,FIGHTING SOUNDS
+Dialogue: 0,0:17:22.41,0:17:24.25,Default,,0,0,0,,Tecna!
+Dialogue: 0,0:17:24.33,0:17:25.45,Default,,0,0,0,,Tecna, are you okay?
+Dialogue: 0,0:17:36.05,0:17:37.33,Default,,0,0,0,,BOOM!
+Dialogue: 0,0:17:45.65,0:17:46.77,Default,,0,0,0,,Stella!
+Dialogue: 0,0:17:54.33,0:17:55.85,Default,,0,0,0,,DARCY GROWLS
+Dialogue: 0,0:18:21.65,0:18:24.13,Default,,0,0,0,,- Thanks, Prince Sky.\N- Don't mention it.
+Dialogue: 0,0:18:25.93,0:18:29.49,Default,,0,0,0,,LIGHTNING STRIKES AND SCREAMS
+Dialogue: 0,0:18:34.17,0:18:37.77,Default,,0,0,0,,FIGHTING NOISES
+Dialogue: 0,0:18:41.13,0:18:45.41,Default,,0,0,0,,STORMY GROWLS
+Dialogue: 0,0:18:45.49,0:18:46.57,Default,,0,0,0,,Tecna.
+Dialogue: 0,0:19:07.45,0:19:08.77,Default,,0,0,0,,DARCY GROWLS
+Dialogue: 0,0:19:13.41,0:19:14.61,Default,,0,0,0,,Uh oh!
+Dialogue: 0,0:19:18.25,0:19:19.89,Default,,0,0,0,,Evil witch! Uh!
+Dialogue: 0,0:19:23.25,0:19:24.93,Default,,0,0,0,,DARCY CHUCKLES
+Dialogue: 0,0:19:26.25,0:19:27.29,Default,,0,0,0,,Hang in there, Tecna.
+Dialogue: 0,0:19:27.37,0:19:30.01,Default,,0,0,0,,How cute! Frozen love birds!
+Dialogue: 0,0:19:30.09,0:19:31.17,Default,,0,0,0,,No!
+Dialogue: 0,0:19:33.73,0:19:34.85,Default,,0,0,0,,Pathetic!
+Dialogue: 0,0:19:34.93,0:19:36.85,Default,,0,0,0,,DARCY STRAINS WITH EFFORT
+Dialogue: 0,0:19:39.77,0:19:42.69,Default,,0,0,0,,I'll squish you like a cockroach!
+Dialogue: 0,0:19:44.73,0:19:45.85,Default,,0,0,0,,Musa!
+Dialogue: 0,0:19:46.97,0:19:50.17,Default,,0,0,0,,Woah! Where do you think\Nyou're going?
+Dialogue: 0,0:19:50.25,0:19:51.45,Default,,0,0,0,,Step aside!
+Dialogue: 0,0:19:51.53,0:19:52.69,Default,,0,0,0,,Or?
+Dialogue: 0,0:19:57.41,0:20:01.13,Default,,0,0,0,,Who is this! Could she be...
+Dialogue: 0,0:20:03.37,0:20:05.89,Default,,0,0,0,,Ah ah... it's her!
+Dialogue: 0,0:20:09.53,0:20:10.85,Default,,0,0,0,,Ohh!
+Dialogue: 0,0:20:10.93,0:20:12.77,Default,,0,0,0,,No!
+Dialogue: 0,0:20:12.85,0:20:15.37,Default,,0,0,0,,ICY GROANS
+Dialogue: 0,0:20:15.45,0:20:16.85,Default,,0,0,0,,What's that?
+Dialogue: 0,0:20:24.29,0:20:25.89,Default,,0,0,0,,Darcy!
+Dialogue: 0,0:20:25.97,0:20:28.49,Default,,0,0,0,,Darcy! Come on...
+Dialogue: 0,0:20:28.57,0:20:31.17,Default,,0,0,0,,Run, quick!
+Dialogue: 0,0:20:31.25,0:20:32.65,Default,,0,0,0,,Let's get outta here! Now!
+Dialogue: 0,0:20:32.73,0:20:35.21,Default,,0,0,0,,Brandon, do you understand\Nany of what is happening?
+Dialogue: 0,0:20:35.29,0:20:37.13,Default,,0,0,0,,I haven't a clue, Sky.
+Dialogue: 0,0:20:40.45,0:20:41.97,Default,,0,0,0,,- Bloom!\N- Oh.
+Dialogue: 0,0:20:50.85,0:20:52.17,Default,,0,0,0,,How are you feeling?
+Dialogue: 0,0:20:52.25,0:20:53.57,Default,,0,0,0,,Much better, thanks.
+Dialogue: 0,0:20:53.65,0:20:56.69,Default,,0,0,0,,Well, with such loving care,\Nhow could you not?
+Dialogue: 0,0:20:56.77,0:20:58.81,Default,,0,0,0,,Oh please, Stella.
+Dialogue: 0,0:20:58.89,0:21:00.33,Default,,0,0,0,,And how about you, Musa?
+Dialogue: 0,0:21:00.41,0:21:02.33,Default,,0,0,0,,Everything's okay now, Sky.
+Dialogue: 0,0:21:02.41,0:21:04.69,Default,,0,0,0,,We're approaching Alfea, Brandon.
+Dialogue: 0,0:21:04.77,0:21:06.85,Default,,0,0,0,,Are you sure\Nyou can walk back, Bloom?
+Dialogue: 0,0:21:06.93,0:21:08.29,Default,,0,0,0,,I mean you still look weak to me.
+Dialogue: 0,0:21:08.37,0:21:10.89,Default,,0,0,0,,Yes, yes. It's better if no one\Nsees us coming with you guys.
+Dialogue: 0,0:21:10.97,0:21:12.81,Default,,0,0,0,,- If you say so.\N- I still don't understand
+Dialogue: 0,0:21:12.89,0:21:15.77,Default,,0,0,0,,how you managed to single-handedly\Nbeat the three witches!
+Dialogue: 0,0:21:15.85,0:21:17.33,Default,,0,0,0,,I dunno either.
+Dialogue: 0,0:21:17.41,0:21:18.77,Default,,0,0,0,,Well, if nothing else,
+Dialogue: 0,0:21:18.85,0:21:20.89,Default,,0,0,0,,I have learned\Nsomething important today.
+Dialogue: 0,0:21:20.97,0:21:24.09,Default,,0,0,0,,You've finally discovered\Nthat I'm always right, is that it?
+Dialogue: 0,0:21:24.17,0:21:28.41,Default,,0,0,0,,No! Never stick around\Nwhere witches like to hang out.
+Dialogue: 0,0:21:28.49,0:21:32.85,Default,,0,0,0,,Musa, you've got to admit\NI was right about you and Riven.
+Dialogue: 0,0:21:32.93,0:21:35.09,Default,,0,0,0,,Even so...\NI saw him in action today,
+Dialogue: 0,0:21:35.17,0:21:38.21,Default,,0,0,0,,and I think he's lost every\Nbit of charm he ever possessed.
+Dialogue: 0,0:21:38.29,0:21:39.37,Default,,0,0,0,,One thing's for sure:
+Dialogue: 0,0:21:39.45,0:21:41.05,Default,,0,0,0,,I don't ever want to see him again.
+Dialogue: 0,0:21:41.13,0:21:42.57,Default,,0,0,0,,He's become a real jerk.
+Dialogue: 0,0:21:42.65,0:21:44.69,Default,,0,0,0,,Ah ah! You admit it!
+Dialogue: 0,0:21:44.77,0:21:46.73,Default,,0,0,0,,Admit what? I didn't say anything!
+Dialogue: 0,0:21:46.81,0:21:48.13,Default,,0,0,0,,Yes, yes! I was right!
+Dialogue: 0,0:21:48.21,0:21:49.69,Default,,0,0,0,,I was right about you,
+Dialogue: 0,0:21:49.77,0:21:52.33,Default,,0,0,0,,and I was right about Tecna...
+Dialogue: 0,0:21:52.41,0:21:54.69,Default,,0,0,0,,and about Bloom!
+Dialogue: 0,0:21:54.77,0:21:56.49,Default,,0,0,0,,About me? What about me?
+Dialogue: 0,0:21:56.57,0:22:00.33,Default,,0,0,0,,- You know, you and... ow!\N- Oh, um nobody. Right, Stella?
+Dialogue: 0,0:22:00.41,0:22:03.65,Default,,0,0,0,,Hh um, yes, right!\NI think I'd better shut up now.
+Dialogue: 0,0:22:03.73,0:22:06.89,Default,,0,0,0,,ALL LAUGH
+Dialogue: 0,0:22:14.97,0:22:17.85,Default,,0,0,0,,Ouch! I think I broke a nail!
+Dialogue: 0,0:22:17.93,0:22:19.69,Default,,0,0,0,,Why did we have to leave so fast?
+Dialogue: 0,0:22:19.77,0:22:22.17,Default,,0,0,0,,I barely had time\Nto say goodbye to Riven.
+Dialogue: 0,0:22:22.25,0:22:23.93,Default,,0,0,0,,We need to hold a special meeting.\NNow.
+Dialogue: 0,0:22:24.01,0:22:25.01,Default,,0,0,0,,Why?
+Dialogue: 0,0:22:25.09,0:22:26.89,Default,,0,0,0,,I think I just\Nfigured something out.
+Dialogue: 0,0:22:26.97,0:22:28.17,Default,,0,0,0,,Something about what?
+Dialogue: 0,0:22:28.25,0:22:29.25,Default,,0,0,0,,Bloom.
+Dialogue: 0,0:22:29.33,0:22:31.85,Default,,0,0,0,,Up until now,\NI didn't think it could be true.
+Dialogue: 0,0:22:32.93,0:22:33.97,Default,,0,0,0,,KNOCKS
+Dialogue: 0,0:22:34.05,0:22:35.33,Default,,0,0,0,,Come in.
+Dialogue: 0,0:22:37.09,0:22:39.01,Default,,0,0,0,,Excuse me,\NI just wanted you to know...
+Dialogue: 0,0:22:39.09,0:22:42.29,Default,,0,0,0,,that I've finished\Nreorganizing the library.
+Dialogue: 0,0:22:42.37,0:22:43.37,Default,,0,0,0,,Very well.
+Dialogue: 0,0:22:43.45,0:22:45.05,Default,,0,0,0,,If there's nothing else, may I...
+Dialogue: 0,0:22:45.13,0:22:49.01,Default,,0,0,0,,Um, actually...\Nthere is one more thing.
+Dialogue: 0,0:22:49.09,0:22:52.93,Default,,0,0,0,,Should Bloom ever try to find out\Nmore about Daphne the Nymph,
+Dialogue: 0,0:22:53.01,0:22:55.97,Default,,0,0,0,,we must deny her access\Nto any information.
+Dialogue: 0,0:22:56.05,0:22:57.53,Default,,0,0,0,,Is that clear?
+Dialogue: 0,0:22:59.53,0:23:01.13,Default,,0,0,0,,In the next episode:
+Dialogue: 0,0:23:01.21,0:23:03.45,Default,,0,0,0,,the exams continue at school.
+Dialogue: 0,0:23:03.53,0:23:07.73,Default,,0,0,0,,Will Bloom be able to pass the test\Nin Palladium's simulation chamber?
+Dialogue: 0,0:23:07.81,0:23:09.49,Default,,0,0,0,,But what are the Trix planning?
+Dialogue: 0,0:23:09.57,0:23:12.01,Default,,0,0,0,,Even Kiko has some\Ndifficult moments ahead.
